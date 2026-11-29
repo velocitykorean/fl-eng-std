@@ -488,5 +488,15 @@
     "duration_sec": 1837.584,
     "turns_count": 172,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261128_105302"
+  },
+  {
+    "episode": 50,
+    "date": "2026-11-29T11:34:16.287728",
+    "topic": "Master Slow English for Explaining Your Work (Without Rambling): From Simple Updates to Clear Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English: Workplace Updates Without Rambling (Episode 50) | English Fluency Studio",
+    "duration_sec": 1968.9120000000014,
+    "turns_count": 190,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261129_105827"
   }
 ]
