@@ -518,5 +518,15 @@
     "duration_sec": 1834.2719999999997,
     "turns_count": 171,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261201_195448"
+  },
+  {
+    "episode": 53,
+    "date": "2026-12-03T01:40:56.195336",
+    "topic": "Master Slow English for Confident Team Updates: Say Progress, Risks, and Next Steps Clearly",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English: Confident Workplace Team Updates (Progress, Risks & Next Steps) | Episode 53",
+    "duration_sec": 1874.1359999999972,
+    "turns_count": 195,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261203_010439"
   }
 ]
