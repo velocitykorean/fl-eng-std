@@ -528,5 +528,15 @@
     "duration_sec": 1874.1359999999972,
     "turns_count": 195,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261203_010439"
+  },
+  {
+    "episode": 54,
+    "date": "2026-12-04T04:08:43.394099",
+    "topic": "Master Slow English for “Quick Answers” at Work: Sound Smart Even When You Don’t Have Time",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English for Workplace “Quick Answers” (Sound Smart Even When You Don’t Have Time) | English Fluency Studio",
+    "duration_sec": 1860.0959999999973,
+    "turns_count": 181,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261204_033514"
   }
 ]
