@@ -538,5 +538,15 @@
     "duration_sec": 1860.0959999999973,
     "turns_count": 181,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261204_033514"
+  },
+  {
+    "episode": 55,
+    "date": "2026-12-05T11:42:21.600710",
+    "topic": "Master Slow English for Deadline Pressure: Clear Updates, Realistic Timelines, and Confident Recovery",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English for WORKPLACE Deadlines (Episode 55) | Clear Updates, Timelines & Confident Recovery",
+    "duration_sec": 1943.2079999999999,
+    "turns_count": 189,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261205_111043"
   }
 ]
