@@ -548,5 +548,15 @@
     "duration_sec": 1943.2079999999999,
     "turns_count": 189,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261205_111043"
+  },
+  {
+    "episode": 56,
+    "date": "2026-12-06T11:20:42.652615",
+    "topic": "Master Slow English for Asking for Clarification: Sound Smart, Calm, and Confident",
+    "keyword": "WORKPLACE",
+    "title": "Slow English Podcast - Master Slow English for Asking for Clarification: Sound Smart, Calm, and Confident | Episode 56",
+    "duration_sec": 1834.4879999999987,
+    "turns_count": 180,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261206_105255"
   }
 ]
