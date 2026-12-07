@@ -558,5 +558,15 @@
     "duration_sec": 1834.4879999999987,
     "turns_count": 180,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261206_105255"
+  },
+  {
+    "episode": 57,
+    "date": "2026-12-07T12:46:09.780127",
+    "topic": "Master Slow English for Project Status Updates: Clear Progress, Smart Risks, and Confident Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English: WORKPLACE Project Status Updates (Emma & Andrew) | English Fluency Studio",
+    "duration_sec": 1996.4399999999991,
+    "turns_count": 186,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261207_120603"
   }
 ]
