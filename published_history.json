@@ -568,5 +568,15 @@
     "duration_sec": 1996.4399999999991,
     "turns_count": 186,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261207_120603"
+  },
+  {
+    "episode": 58,
+    "date": "2026-12-08T14:10:38.254304",
+    "topic": "Master Slow English for Client-Friendly Explanations: From Concepts to Clear Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "Secret Slow English Script for Workplace Clients: From Concepts to Clear Next Steps (English) — Ep. 58",
+    "duration_sec": 1747.559999999999,
+    "turns_count": 175,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261208_134058"
   }
 ]
