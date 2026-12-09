@@ -578,5 +578,15 @@
     "duration_sec": 1747.559999999999,
     "turns_count": 175,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261208_134058"
+  },
+  {
+    "episode": 59,
+    "date": "2026-12-09T16:10:05.438735",
+    "topic": "Master Slow English for Handling Feedback: Say “Thank You,” Ask Smart Questions, and Improve Fast",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio EP 59: Slow English for WORKPLACE Feedback—Listen, Thank, Then Ask | Master",
+    "duration_sec": 1876.992,
+    "turns_count": 178,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261209_152949"
   }
 ]
