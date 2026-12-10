@@ -588,5 +588,15 @@
     "duration_sec": 1876.992,
     "turns_count": 178,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261209_152949"
+  },
+  {
+    "episode": 60,
+    "date": "2026-12-10T17:50:26.939083",
+    "topic": "Slow English for Handling Tough Emails: Reply Clearly, Stay Calm, and Protect Your Professional Tone",
+    "keyword": "WORKPLACE",
+    "title": "Slow English Podcast - Slow English for Handling Tough Emails: Reply Clearly, Stay Calm, and Protect Your Professional Tone | Episode 60",
+    "duration_sec": 1806.023999999999,
+    "turns_count": 162,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261210_171730"
   }
 ]
