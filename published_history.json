@@ -608,5 +608,15 @@
     "duration_sec": 1854.7199999999984,
     "turns_count": 184,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261211_184049"
+  },
+  {
+    "episode": 62,
+    "date": "2026-12-12T17:51:03.080181",
+    "topic": "master slow english for meetings: speak clearly, guide the discussion, and close with confident next steps",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English for WORKPLACE Meetings (Episode 62): Speak Clearly, Guide the Discussion, Close Confidently",
+    "duration_sec": 1792.7039999999988,
+    "turns_count": 180,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261212_172015"
   }
 ]
