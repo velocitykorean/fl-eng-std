@@ -618,5 +618,15 @@
     "duration_sec": 1792.7039999999988,
     "turns_count": 180,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261212_172015"
+  },
+  {
+    "episode": 63,
+    "date": "2026-12-13T17:19:35.246245",
+    "topic": "Master Slow English for Being More Confident in Meetings: Speak Up, Stay Clear, and Lead Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English in WORKPLACE Meetings (Episode 63): Confidently Speak Up & Lead Next Steps",
+    "duration_sec": 1854.2880000000007,
+    "turns_count": 188,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261213_164007"
   }
 ]
