@@ -628,5 +628,15 @@
     "duration_sec": 1854.2880000000007,
     "turns_count": 188,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261213_164007"
+  },
+  {
+    "episode": 64,
+    "date": "2026-12-14T18:51:50.335713",
+    "topic": "Master Slow English for Workplace Confidence: Say It Clearly, Agree Fast, and Follow Up",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio Episode 64: The Secret Slow English Workplace Script for Clear Updates & Fast Agreement",
+    "duration_sec": 2116.5599999999995,
+    "turns_count": 191,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261214_175928"
   }
 ]
