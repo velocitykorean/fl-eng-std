@@ -638,5 +638,15 @@
     "duration_sec": 2116.5599999999995,
     "turns_count": 191,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261214_175928"
+  },
+  {
+    "episode": 65,
+    "date": "2026-12-15T22:33:48.389209",
+    "topic": "Slow English for Salary Talk: Speak Clearly, Stay Polite, and Ask for a Raise Confidently",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio Ep 65: Slow English for a Workplace Salary Talk (Polite + Confident Raise)",
+    "duration_sec": 1665.24,
+    "turns_count": 168,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261215_220840"
   }
 ]
