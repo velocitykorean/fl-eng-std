@@ -648,5 +648,15 @@
     "duration_sec": 1665.24,
     "turns_count": 168,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261215_220840"
+  },
+  {
+    "episode": 66,
+    "date": "2026-12-16T14:25:58.543319",
+    "topic": "Master Slow English for Productive Disagreements: Calm Words, Clear Requests, and Strong Follow-Ups",
+    "keyword": "WORKPLACE",
+    "title": "Secret to Productive Workplace Disagreements: Slow English That Stays Calm | Episode 66",
+    "duration_sec": 1774.847999999997,
+    "turns_count": 180,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261216_134450"
   }
 ]
