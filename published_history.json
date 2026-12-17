@@ -658,5 +658,15 @@
     "duration_sec": 1774.847999999997,
     "turns_count": 180,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261216_134450"
+  },
+  {
+    "episode": 67,
+    "date": "2026-12-17T09:22:29.723636",
+    "topic": "Master Slow English for Networking Events: Introduce Yourself, Keep Conversations Going, and Follow Up",
+    "keyword": "NETWORKING",
+    "title": "Secret Slow English for NETWORKING: Keep Conversations Going + Follow Up",
+    "duration_sec": 1855.4399999999994,
+    "turns_count": 183,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261217_085245"
   }
 ]
