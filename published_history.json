@@ -678,5 +678,15 @@
     "duration_sec": 1699.5359999999998,
     "turns_count": 167,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261218_084601"
+  },
+  {
+    "episode": 69,
+    "date": "2026-12-19T08:57:07.681150",
+    "topic": "Master Slow English for “I’m Late” Situations: Apologize, Update, and Reschedule Professionally",
+    "keyword": "WORKPLACE",
+    "title": "Slow English Podcast - Master Slow English for “I’m Late” Situations: Apologize, Update, and Reschedule Professionally | Episode 69",
+    "duration_sec": 1717.3439999999994,
+    "turns_count": 174,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261219_083417"
   }
 ]
