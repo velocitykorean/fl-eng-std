@@ -698,5 +698,15 @@
     "duration_sec": 1924.9199999999996,
     "turns_count": 178,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261220_084419"
+  },
+  {
+    "episode": 71,
+    "date": "2026-12-21T10:01:14.195414",
+    "topic": "Master Slow English for Smart Follow-Ups: Check Progress, Confirm Next Steps, and Sound Professional",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English: WORKPLACE Smart Follow-Ups (Check Progress + Confirm Next Steps) | Ep 71",
+    "duration_sec": 1522.8,
+    "turns_count": 169,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261221_093941"
   }
 ]
