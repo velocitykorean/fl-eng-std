@@ -718,5 +718,15 @@
     "duration_sec": 2008.9440000000002,
     "turns_count": 191,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261222_093300"
+  },
+  {
+    "episode": 73,
+    "date": "2026-12-23T09:36:18.823159",
+    "topic": "Master Slow English for Answering Interview Questions Clearly (Even When You’re Nervous)",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English (WORKPLACE Interviews) — Answer Clearly Even When Nervous | Episode 73",
+    "duration_sec": 1893.6000000000001,
+    "turns_count": 172,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261223_090544"
   }
 ]
