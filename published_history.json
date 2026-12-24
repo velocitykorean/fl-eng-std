@@ -728,5 +728,15 @@
     "duration_sec": 1893.6000000000001,
     "turns_count": 172,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261223_090544"
+  },
+  {
+    "episode": 74,
+    "date": "2026-12-24T09:54:51.957722",
+    "topic": "Master Slow English for “Can You Help Me?”: Clear Requests, Fast Responses, and Professional Results",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English at WORKPLACE: “Can You Help Me?” Clear Requests + Fast Responses (Episode 74)",
+    "duration_sec": 1867.4399999999991,
+    "turns_count": 185,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261224_092124"
   }
 ]
