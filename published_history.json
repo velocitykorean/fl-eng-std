@@ -738,5 +738,15 @@
     "duration_sec": 1867.4399999999991,
     "turns_count": 185,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261224_092124"
+  },
+  {
+    "episode": 75,
+    "date": "2026-12-25T10:03:34.407956",
+    "topic": "Slow English for Workplace Small Talk to Build Trust (Without Awkwardness)",
+    "keyword": "WORKPLACE",
+    "title": "Secret WORKPLACE Small Talk in Slow English: Break the Awkwardness Fast (Episode 75)",
+    "duration_sec": 1809.1440000000002,
+    "turns_count": 182,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261225_093005"
   }
 ]
