@@ -748,5 +748,15 @@
     "duration_sec": 1809.1440000000002,
     "turns_count": 182,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261225_093005"
+  },
+  {
+    "episode": 76,
+    "date": "2026-12-26T09:29:49.994826",
+    "topic": "Slow English for Tough Conversations: Set Boundaries, Stay Polite, and Get Results",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio: Slow English for Tough Workplace Conversations (Boundaries + Polite Results)",
+    "duration_sec": 1816.9199999999996,
+    "turns_count": 182,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261226_090325"
   }
 ]
