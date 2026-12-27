@@ -758,5 +758,15 @@
     "duration_sec": 1816.9199999999996,
     "turns_count": 182,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261226_090325"
+  },
+  {
+    "episode": 77,
+    "date": "2026-12-27T10:08:15.455270",
+    "topic": "Slow English for Daily Work Updates: Report Progress, Flag Risks, and Close with Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "English Slow Podcast (Workplace Update): Report Progress, Flag Risks, Next Steps | EP 77",
+    "duration_sec": 1877.9759999999997,
+    "turns_count": 190,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261227_092653"
   }
 ]
