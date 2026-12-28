@@ -768,5 +768,15 @@
     "duration_sec": 1877.9759999999997,
     "turns_count": 190,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261227_092653"
+  },
+  {
+    "episode": 78,
+    "date": "2026-12-28T10:59:45.305943",
+    "topic": "Slow English for Confident Problem-Solving: Explain Issues, Propose Solutions, and Close with Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "English Podcast Episode 78: Secret Slow English for Workplace Problem-Solving (Say the Issue + Next Steps)",
+    "duration_sec": 1764.2639999999992,
+    "turns_count": 178,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261228_102221"
   }
 ]
