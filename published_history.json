@@ -778,5 +778,15 @@
     "duration_sec": 1764.2639999999992,
     "turns_count": 178,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261228_102221"
+  },
+  {
+    "episode": 79,
+    "date": "2026-12-29T10:40:32.014113",
+    "topic": "Master Slow English for Crucial Updates: Say What’s Done, What’s Next, and What You Need",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio: Master Slow English for Workplace Updates (Done → Next → Need)",
+    "duration_sec": 1802.4960000000005,
+    "turns_count": 176,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261229_100010"
   }
 ]
