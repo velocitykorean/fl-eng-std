@@ -788,5 +788,15 @@
     "duration_sec": 1802.4960000000005,
     "turns_count": 176,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261229_100010"
+  },
+  {
+    "episode": 80,
+    "date": "2026-12-30T10:29:48.534120",
+    "topic": "Master Slow English for “Can You Repeat That?” Moments: Clear Listening + Confident Replies at Work",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio EP 80: Master Slow English—“Can You Repeat That?” for WORKPLACE Meetings (Clear + Confident)",
+    "duration_sec": 1662.8159999999998,
+    "turns_count": 180,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261230_095303"
   }
 ]
