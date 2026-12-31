@@ -798,5 +798,15 @@
     "duration_sec": 1662.8159999999998,
     "turns_count": 180,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261230_095303"
+  },
+  {
+    "episode": 81,
+    "date": "2026-12-31T10:17:58.510832",
+    "topic": "Slow English for Explaining Delays and Changing Plans Without Losing Trust",
+    "keyword": "WORKPLACE",
+    "title": "English Fluency Studio Episode 81: Slow English for Workplace Trust—Running Behind Without Stress",
+    "duration_sec": 1894.4640000000004,
+    "turns_count": 192,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261231_095139"
   }
 ]
