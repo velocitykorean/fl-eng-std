@@ -808,5 +808,15 @@
     "duration_sec": 1894.4640000000004,
     "turns_count": 192,
     "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20261231_095139"
+  },
+  {
+    "episode": 82,
+    "date": "2027-01-01T10:45:24.690737",
+    "topic": "Master Slow English for Difficult Feedback: Receive It Calmly and Respond with Clear Next Steps",
+    "keyword": "WORKPLACE",
+    "title": "Master Slow English in the WORKPLACE: Hear Tough Feedback Calmly (Episode 82) | English Fluency Studio",
+    "duration_sec": 1722.839999999999,
+    "turns_count": 170,
+    "run_dir": "/home/runner/work/fl-eng-std/fl-eng-std/output/run_20270101_101318"
   }
 ]
